@@ -1,0 +1,37 @@
+# Environnements virtuels Python
+venv/
+.venv/
+env/
+
+# Variables d'environnement (secrets)
+.env
+
+# Fichiers Python compilés
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Données et modèles (trop lourds pour Git)
+data/
+models/
+*.pdf
+
+# Logs
+logs/
+*.log
+
+# Fichiers temporaires
+*.tmp
+*.bak
+
+# Éditeurs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
